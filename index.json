@@ -28,14 +28,14 @@
       "author": "KaliLugu",
       "repo": "KaliLugu/ghostrider-tt3mods",
       "tag": "v1.0",
-      "asset": 852100196,
-      "url": "https://github.com/KaliLugu/ghostrider-tt3mods/releases/download/v1.0/ghostrider.zip",
-      "size": 87311133,
-      "sha256": "a0d8394fe00908975787856663de29e15fc745a877b00eb03047db423216356c",
+      "asset": 852687667,
+      "url": "https://github.com/KaliLugu/ghostrider-tt3mods/releases/download/v1.0/ghostrider-1.zip",
+      "size": 87311138,
+      "sha256": "17791acb0a65e4b96c64fb9b4cd45d9ffbfa3b5b3899047074f3ac70bdf2b516",
       "published": "2026-12-08",
       "dependencies": [
         {
-          "id": "gsxr_noir"
+          "id": "black_gsxr"
         }
       ],
       "native": true,

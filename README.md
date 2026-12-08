@@ -13,7 +13,7 @@ is downloaded from there.
 <table>
 <tr><th>Mod</th><th>Author</th><th>Release</th><th></th></tr>
 <tr><td><a href="https://github.com/KaliLugu/black-gsxr-tt3mods"><b>Black GSX-R</b></a> 1<br><sub><code>black_gsxr</code> livery</sub></td><td><a href="https://github.com/KaliLugu">KaliLugu</a></td><td><a href="https://github.com/KaliLugu/black-gsxr-tt3mods/releases/download/v1.0.0/black_gsxr.zip">v1.0.0</a><br><sub>2026-12-08, 28 KB</sub></td><td><a href="../../issues/new?template=2-report-mod.yml&amp;mod-id=black_gsxr">report</a></td></tr>
-<tr><td><a href="https://github.com/KaliLugu/ghostrider-tt3mods"><b>GhostRider</b></a> 1<br><sub><code>ghostrider</code> native code, track, bike</sub></td><td><a href="https://github.com/KaliLugu">KaliLugu</a></td><td><a href="https://github.com/KaliLugu/ghostrider-tt3mods/releases/download/v1.0/ghostrider.zip">v1.0</a><br><sub>2026-12-08, 87.3 MB</sub></td><td><a href="../../issues/new?template=2-report-mod.yml&amp;mod-id=ghostrider">report</a></td></tr>
+<tr><td><a href="https://github.com/KaliLugu/ghostrider-tt3mods"><b>GhostRider</b></a> 1<br><sub><code>ghostrider</code> native code, track, bike</sub></td><td><a href="https://github.com/KaliLugu">KaliLugu</a></td><td><a href="https://github.com/KaliLugu/ghostrider-tt3mods/releases/download/v1.0/ghostrider-1.zip">v1.0</a><br><sub>2026-12-08, 87.3 MB</sub></td><td><a href="../../issues/new?template=2-report-mod.yml&amp;mod-id=ghostrider">report</a></td></tr>
 </table>
 <!-- catalog:end -->
 
