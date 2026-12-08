@@ -37,7 +37,7 @@ bot says what.
 
 ## Use the database
 
-`https://raw.githubusercontent.com/KaliLugu/tt3-mod-db/main/index.json` lists every mod:
+`https://raw.githubusercontent.com/KaliLugu/tt3-mod-db/HEAD/index.json` lists every mod:
 
 | Field | Content |
 |---|---|
@@ -76,11 +76,11 @@ stay on the players' computers.
 
 ## Setup
 
-1. Push to `main`, in a public repository. The `Catalog` workflow creates the labels, and the form
+1. Push to `master`, in a public repository. The `Catalog` workflow creates the labels, and the form
    is ready.
 2. Settings → Actions → General → **Allow GitHub Actions to create and approve pull requests**,
    for the mods to review.
-3. The bot pushes to `main`: a branch protection rule must let it through.
+3. The bot pushes to `master`: a branch protection rule must let it through.
 
 GitHub pauses scheduled workflows after 60 days without any commit: re-enable `Catalog` in the
 Actions tab if that happens.
