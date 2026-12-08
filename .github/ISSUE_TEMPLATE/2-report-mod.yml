@@ -1,0 +1,26 @@
+name: Report a mod
+description: Harmful or stolen content, or removal of your own mod
+title: "[Report] "
+labels: ["report"]
+body:
+  - type: input
+    id: mod-id
+    attributes:
+      label: Mod ID
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Reason
+      options:
+        - Harmful or inappropriate content
+        - Uses my work without permission
+        - Does not work
+        - I am the author and want it delisted
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details

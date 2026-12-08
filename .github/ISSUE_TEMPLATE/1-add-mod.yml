@@ -1,0 +1,43 @@
+name: Add a mod
+description: List the mods of your GitHub repository
+title: "[Mod] "
+labels: ["mod"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Your mod stays in your repository: this database only keeps a link to its latest release.
+        Attach the mod's `.zip` to a release first. Later releases are picked up automatically.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: A public GitHub repository of yours.
+      placeholder: https://github.com/you/your-mod
+    validations:
+      required: true
+  - type: dropdown
+    id: tags
+    attributes:
+      label: Tags
+      multiple: true
+      options:
+        - track
+        - bike
+        - livery
+        - rider
+        - physics
+        - graphics
+        - sound
+        - interface
+        - gameplay
+        - tool
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Agreement
+      options:
+        - label: >-
+            I made these mods or have permission to share them. They contain nothing harmful or
+            illegal. I understand they can be delisted at any time.
+          required: true

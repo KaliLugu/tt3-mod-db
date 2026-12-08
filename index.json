@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "id": "black_gsxr",
+      "name": "Black GSX-R",
+      "version": "1",
+      "format": 2,
+      "author": "KaliLugu",
+      "repo": "KaliLugu/black-gsxr-tt3mods",
+      "tag": "v1.0.0",
+      "asset": 852563031,
+      "url": "https://github.com/KaliLugu/black-gsxr-tt3mods/releases/download/v1.0.0/black_gsxr.zip",
+      "size": 27831,
+      "sha256": "74de621b95da3e94b9b492ff3d5d30d0d342978815cbcf2562ebf32e80dc18d9",
+      "published": "2026-12-08",
+      "dependencies": [],
+      "native": false,
+      "tags": [
+        "livery"
+      ]
+    },
+    {
+      "id": "ghostrider",
+      "name": "GhostRider",
+      "version": "1",
+      "format": 2,
+      "author": "KaliLugu",
+      "repo": "KaliLugu/ghostrider-tt3mods",
+      "tag": "v1.0",
+      "asset": 852100196,
+      "url": "https://github.com/KaliLugu/ghostrider-tt3mods/releases/download/v1.0/ghostrider.zip",
+      "size": 87311133,
+      "sha256": "a0d8394fe00908975787856663de29e15fc745a877b00eb03047db423216356c",
+      "published": "2026-12-08",
+      "dependencies": [
+        {
+          "id": "gsxr_noir"
+        }
+      ],
+      "native": true,
+      "tags": [
+        "track",
+        "bike"
+      ]
+    }
+  ]
+}

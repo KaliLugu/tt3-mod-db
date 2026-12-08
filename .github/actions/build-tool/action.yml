@@ -1,0 +1,15 @@
+name: Build moddb
+description: Builds the tool, or takes it from the cache, as $RUNNER_TEMP/moddb
+runs:
+  using: composite
+  steps:
+    - id: cache
+      uses: actions/cache@v6
+      with:
+        path: ${{ runner.temp }}/moddb
+        key: moddb-${{ runner.os }}-${{ hashFiles('tool/Cargo.lock', 'tool/Cargo.toml', 'tool/src/**') }}
+    - if: steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        cargo build --release --locked --manifest-path tool/Cargo.toml
+        cp tool/target/release/moddb "$RUNNER_TEMP/moddb"

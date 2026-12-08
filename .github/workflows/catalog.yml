@@ -1,0 +1,31 @@
+name: Catalog
+
+# Follows the releases of the listed repositories. Also runs after a push or a merge by
+# a person; the bot's own commits do not trigger workflows.
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write # create the labels
+
+concurrency: catalog
+
+jobs:
+  sync:
+    if: github.ref_name == github.event.repository.default_branch || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/build-tool
+      - run: '"$RUNNER_TEMP/moddb" sync'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch || github.ref_name }}

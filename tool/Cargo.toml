@@ -1,0 +1,19 @@
+[package]
+name = "moddb"
+version = "0.1.0"
+edition = "2021"
+description = "Checks and lists the TT3 mods published in GitHub releases"
+publish = false
+
+[dependencies]
+crc32fast = "1"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+toml = { version = "1", default-features = false, features = ["parse", "serde"] }
+ureq = { version = "3", features = ["json"] }
+zip = { version = "2.4", default-features = false, features = ["deflate"] }
+
+[profile.release]
+overflow-checks = true
