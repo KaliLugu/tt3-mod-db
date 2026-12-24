@@ -14,6 +14,7 @@ is downloaded from there.
 <tr><th>Mod</th><th>Author</th><th>Release</th><th></th></tr>
 <tr><td><a href="https://github.com/KaliLugu/black-gsxr-tt3mods"><b>Black GSX-R</b></a> 1<br><sub><code>black_gsxr</code> livery</sub></td><td><a href="https://github.com/KaliLugu">KaliLugu</a></td><td><a href="https://github.com/KaliLugu/black-gsxr-tt3mods/releases/download/v1.0.0/black_gsxr.zip">v1.0.0</a><br><sub>2026-12-08, 28 KB</sub></td><td><a href="../../issues/new?template=2-report-mod.yml&amp;mod-id=black_gsxr">report</a></td></tr>
 <tr><td><a href="https://github.com/KaliLugu/ghostrider-tt3mods"><b>GhostRider</b></a> 1.2.0<br><sub><code>ghostrider</code> native code, track, bike</sub></td><td><a href="https://github.com/KaliLugu">KaliLugu</a></td><td><a href="https://github.com/KaliLugu/ghostrider-tt3mods/releases/download/v1.2.0/ghostrider-1.2.0.zip">v1.2.0</a><br><sub>2026-12-22, 155.7 MB</sub></td><td><a href="../../issues/new?template=2-report-mod.yml&amp;mod-id=ghostrider">report</a></td></tr>
+<tr><td><a href="https://github.com/KaliLugu/TT3-mods-gsxr1000-400hp"><b>GSX-R1000R 400 ch</b></a> 2<br><sub><code>gsxr1000_400ch</code> bike</sub></td><td><a href="https://github.com/KaliLugu">KaliLugu</a></td><td><a href="https://github.com/KaliLugu/TT3-mods-gsxr1000-400hp/releases/download/v1.0.0/gsxr1000_400ch.zip">v1.0.0</a><br><sub>2026-12-24, 4 KB</sub></td><td><a href="../../issues/new?template=2-report-mod.yml&amp;mod-id=gsxr1000_400ch">report</a> · <a href="../../issues/1">issue</a></td></tr>
 </table>
 <!-- catalog:end -->
 

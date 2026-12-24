@@ -39,6 +39,25 @@
         "track",
         "bike"
       ]
+    },
+    {
+      "id": "gsxr1000_400ch",
+      "name": "GSX-R1000R 400 ch",
+      "version": "2",
+      "format": 2,
+      "author": "KaliLugu",
+      "repo": "KaliLugu/TT3-mods-gsxr1000-400hp",
+      "tag": "v1.0.0",
+      "asset": 931810581,
+      "url": "https://github.com/KaliLugu/TT3-mods-gsxr1000-400hp/releases/download/v1.0.0/gsxr1000_400ch.zip",
+      "size": 3429,
+      "sha256": "361bec9a4de873cf5b1fe43dd350c2d44365a8ed8d12c31022aec6b751b117fd",
+      "published": "2026-12-24",
+      "dependencies": [],
+      "native": false,
+      "tags": [
+        "bike"
+      ]
     }
   ]
 }
