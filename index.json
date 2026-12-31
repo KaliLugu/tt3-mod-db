@@ -58,6 +58,25 @@
       "tags": [
         "bike"
       ]
+    },
+    {
+      "id": "nurburgring",
+      "name": "Nürburgring Nordschleife",
+      "version": "20",
+      "format": 1,
+      "author": "KaliLugu",
+      "repo": "KaliLugu/nurburgring-tt3-mods",
+      "tag": "1.0.0",
+      "asset": 978113319,
+      "url": "https://github.com/KaliLugu/nurburgring-tt3-mods/releases/download/1.0.0/nurburgring.zip",
+      "size": 712649431,
+      "sha256": "5a8146c494e04ef667eefa7649ecb58881802cc5879d39a04cdcd05a75d20a15",
+      "published": "2026-12-31",
+      "dependencies": [],
+      "native": false,
+      "tags": [
+        "track"
+      ]
     }
   ]
 }
